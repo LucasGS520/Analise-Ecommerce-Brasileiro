@@ -1,0 +1,19 @@
+# Segredos
+.env
+
+# Ambiente local, gerado pelo plugin `data`
+.venv/
+.runtime/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+.jupyter/
+.jupyter_ystore.db*
+__pycache__/
+*.pyc
+
+# Dados: só o arquivo original compactado é versionado; o resto é gerado a partir dele
+dados/*
+!dados/originais/
+dados/originais/*
+!dados/originais/*.zip

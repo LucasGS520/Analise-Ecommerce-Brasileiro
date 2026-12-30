@@ -1,0 +1,9 @@
+{
+  "files.exclude": {
+    "**/.ipynb_checkpoints": true,
+    ".jupyter": true,
+    ".jupyter_ystore.db*": true,
+    ".runtime": true,
+    ".venv": true
+  }
+}

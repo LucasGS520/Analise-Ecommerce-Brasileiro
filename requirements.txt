@@ -1,0 +1,5 @@
+# Bibliotecas desta análise. O lado Jupyter vem do plugin `data`.
+pandas==3.1.2
+matplotlib==3.11.2
+openpyxl==3.1.5
+pyarrow==27.0.0
